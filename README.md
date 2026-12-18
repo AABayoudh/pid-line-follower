@@ -2,7 +2,7 @@
 
 Arduino line followers built for Tunisian student robotics competitions, from a two-sensor bang-bang test in 2023 to an Arduino Mega robot with five IR sensors, PD control and wheel encoders in 2025. Every generation that survived is here, in order, so the progression is visible: on/off steering → analog QTR arrays with full PID → digital arrays with a lookup-table error and PD → encoder-assisted PD.
 
-**Competitions:** ULT (2023) · INSAT (March 2024) · ESPRIT (2024) · 🥉 3rd place, RobotekIR 3.0, ISET Radès (2025 robot)
+**Competitions:** ULT (2023) · INSAT (March 2024) · ESPRIT (2024) · 🥉 3rd place, RobotekIR 3.0, ISET Radès (2025)
 
 **Author:** Amen Allah Bayoudh (personal project: design, wiring and firmware).
 
