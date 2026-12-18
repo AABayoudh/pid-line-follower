@@ -1,0 +1,13 @@
+build/
+.pio/
+*.hex
+*.elf
+*.bin
+*.pdsbak
+*.workspace
+Backup Of *
+.vscode/
+.DS_Store
+Thumbs.db
+secrets.h
+.env
