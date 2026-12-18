@@ -4,7 +4,7 @@ Arduino line followers built for Tunisian student robotics competitions, from a 
 
 **Competitions:** ULT (2023) · INSAT (March 2024) · ESPRIT (2024) · 🥉 3rd place, RobotekIR 3.0, ISET Radès (2025 robot)
 
-**Team:** Amen Allah Bayoudh (lead, firmware and wiring); the 2025 robot was built with Hamza Touati and Seif Ben Azzouz.
+**Author:** Amen Allah Bayoudh (personal project: design, wiring and firmware).
 
 <p align="center">
   <img src="docs/images/wiring-mega-5ir-l298n.png" width="70%" alt="2025 robot wiring: Arduino Mega, five IR modules, L298N, two motors, 3.7 V LiPo">

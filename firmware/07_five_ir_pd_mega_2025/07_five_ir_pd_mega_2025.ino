@@ -1,6 +1,6 @@
-// 2025 robot: Arduino Mega, five IR sensors, PD control, start button (with Hamza Touati and Seif Ben Azzouz).
+// 2025 robot: Arduino Mega, five IR sensors, PD control, start button.
 
-// Line follower, 2025 - Amen Allah Bayoudh with Hamza Touati and Seif Ben Azzouz
+// Line follower, 2025 - Amen Allah Bayoudh
 #define BOTNA 46
 
 #define right_speed 3
